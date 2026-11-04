@@ -66,7 +66,7 @@ int
 main(int argc, char **argv)
 {
     static const unsigned spacebit[3] = { 0x0200, 0x0100, 0x0080 };
-    const char *prefix = (argc > 2) ? argv[2] : "svdsp";
+    const char *prefix = (argc > 2) ? argv[2] : "s3";
     unsigned    space, variant, addr, w;
     unsigned    saved3;
     int         ok;
